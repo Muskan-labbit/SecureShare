@@ -1,0 +1,6 @@
+{
+  "name": "SecretShare",
+  "description": "Self-destructing secure file sharing with AES-256-GCM authenticated encryption, temporary password-protected links, rate limiting, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
